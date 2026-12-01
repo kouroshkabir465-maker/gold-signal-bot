@@ -135,9 +135,9 @@
   "box_bot": 3588.6,
   "box_size": 61.96,
   "quality": "پایین",
-  "status": "open",
+  "status": "SL",
   "filled_at": "2026-12-01 08:00:00+00:00",
-  "result_at": null
+  "result_at": "2026-12-01 08:45:00+00:00"
  },
  {
   "id": "2026-12-01|brk_up",
@@ -155,8 +155,8 @@
   "box_bot": 3588.6,
   "box_size": 61.96,
   "quality": "پایین",
-  "status": "pending",
-  "filled_at": null,
+  "status": "open",
+  "filled_at": "2026-12-01 08:45:00+00:00",
   "result_at": null
  }
 ]
