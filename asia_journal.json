@@ -138,5 +138,25 @@
   "status": "open",
   "filled_at": "2026-12-01 08:00:00+00:00",
   "result_at": null
+ },
+ {
+  "id": "2026-12-01|brk_up",
+  "day": "2026-12-01",
+  "kind": "brk_up",
+  "dir": "BUY",
+  "bar": "2026-12-01 08:30:00+00:00",
+  "entry": 3650.56,
+  "sl": 3638.56,
+  "tp1": 3662.56,
+  "tp2": 3674.56,
+  "risk": 12.0,
+  "h4": -1,
+  "box_top": 3650.56,
+  "box_bot": 3588.6,
+  "box_size": 61.96,
+  "quality": "پایین",
+  "status": "pending",
+  "filled_at": null,
+  "result_at": null
  }
 ]
