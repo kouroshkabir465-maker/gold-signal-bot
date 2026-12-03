@@ -195,8 +195,8 @@
   "box_bot": 3636.67,
   "box_size": 53.54,
   "quality": "بالا",
-  "status": "pending",
+  "status": "not filled",
   "filled_at": null,
-  "result_at": null
+  "result_at": "2026-12-03 22:00:00+00:00"
  }
 ]
