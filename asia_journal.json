@@ -198,5 +198,25 @@
   "status": "not filled",
   "filled_at": null,
   "result_at": "2026-12-03 22:00:00+00:00"
+ },
+ {
+  "id": "2026-12-04|sw_lo",
+  "day": "2026-12-04",
+  "kind": "sw_lo",
+  "dir": "BUY",
+  "bar": "2026-12-04 08:00:00+00:00",
+  "entry": 3639.88,
+  "sl": 3630.08,
+  "tp1": 3692.13,
+  "tp2": 3752.91,
+  "risk": 9.8,
+  "h4": 0,
+  "box_top": 3752.91,
+  "box_bot": 3631.35,
+  "box_size": 121.56,
+  "quality": "پایین",
+  "status": "open",
+  "filled_at": "2026-12-04 08:00:00+00:00",
+  "result_at": null
  }
 ]
