@@ -664,8 +664,10 @@
   "tp1": 3809.3947289965063,
   "tp2": 3865.585877993012,
   "src": "XAU/USD · Twelve Data",
-  "status": "open",
+  "status": "closed",
   "tp1_hit": true,
-  "last_checked": "2026-12-07 05:30:00+00:00"
+  "last_checked": "2026-12-07 05:30:00+00:00",
+  "closed_at": "2026-12-07 05:45:00+00:00",
+  "R": 0.5
  }
 ]
