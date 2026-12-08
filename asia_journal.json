@@ -315,8 +315,28 @@
   "box_bot": 3762.23,
   "box_size": 30.5,
   "quality": "پایین",
-  "status": "pending",
-  "filled_at": null,
+  "status": "open",
+  "filled_at": "2026-12-08 13:30:00+00:00",
+  "result_at": null
+ },
+ {
+  "id": "2026-12-08|sw_lo",
+  "day": "2026-12-08",
+  "kind": "sw_lo",
+  "dir": "BUY",
+  "bar": "2026-12-08 13:30:00+00:00",
+  "entry": 3766.71,
+  "sl": 3756.02,
+  "tp1": 3777.47,
+  "tp2": 3792.72,
+  "risk": 10.69,
+  "h4": 1,
+  "box_top": 3792.72,
+  "box_bot": 3762.23,
+  "box_size": 30.5,
+  "quality": "بالا",
+  "status": "open",
+  "filled_at": "2026-12-08 13:30:00+00:00",
   "result_at": null
  }
 ]
