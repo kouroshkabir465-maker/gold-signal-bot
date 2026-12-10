@@ -438,5 +438,25 @@
   "status": "open",
   "filled_at": "2026-12-10 15:00:00+00:00",
   "result_at": null
+ },
+ {
+  "id": "2026-12-10|brk_dn",
+  "day": "2026-12-10",
+  "kind": "brk_dn",
+  "dir": "SELL",
+  "bar": "2026-12-10 15:15:00+00:00",
+  "entry": 3754.92,
+  "sl": 3766.92,
+  "tp1": 3742.92,
+  "tp2": 3730.92,
+  "risk": 12.0,
+  "h4": 1,
+  "box_top": 3817.47,
+  "box_bot": 3754.92,
+  "box_size": 62.54,
+  "quality": "پایین",
+  "status": "pending",
+  "filled_at": null,
+  "result_at": null
  }
 ]
