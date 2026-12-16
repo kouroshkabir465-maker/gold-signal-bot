@@ -595,8 +595,28 @@
   "box_bot": 3671.07,
   "box_size": 30.1,
   "quality": "پایین",
-  "status": "open",
+  "status": "SL",
   "filled_at": "2026-12-16 08:00:00+00:00",
+  "result_at": "2026-12-16 08:15:00+00:00"
+ },
+ {
+  "id": "2026-12-16|brk_dn",
+  "day": "2026-12-16",
+  "kind": "brk_dn",
+  "dir": "SELL",
+  "bar": "2026-12-16 08:15:00+00:00",
+  "entry": 3671.07,
+  "sl": 3677.09,
+  "tp1": 3665.05,
+  "tp2": 3659.03,
+  "risk": 6.02,
+  "h4": -1,
+  "box_top": 3701.17,
+  "box_bot": 3671.07,
+  "box_size": 30.1,
+  "quality": "بالا",
+  "status": "pending",
+  "filled_at": null,
   "result_at": null
  }
 ]
