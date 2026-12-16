@@ -794,7 +794,7 @@
   "src": "XAU/USD · Twelve Data",
   "status": "open",
   "tp1_hit": false,
-  "last_checked": "2026-12-16 07:15:00+00:00"
+  "last_checked": "2026-12-16 07:30:00+00:00"
  },
  {
   "id": 51,
@@ -808,6 +808,19 @@
   "src": "XAU/USD · Twelve Data",
   "status": "open",
   "tp1_hit": false,
-  "last_checked": "2026-12-16 07:15:00+00:00"
+  "last_checked": "2026-12-16 07:30:00+00:00"
+ },
+ {
+  "id": 52,
+  "side": -1,
+  "time": "2026-12-16 10:47:23.824702+03:00",
+  "bar": "2026-12-16 07:45:00+00:00",
+  "entry": 3679.37784,
+  "sl": 3697.5716070869717,
+  "tp1": 3661.1840729130286,
+  "tp2": 3642.990305826057,
+  "src": "XAU/USD · Twelve Data",
+  "status": "open",
+  "tp1_hit": false
  }
 ]
