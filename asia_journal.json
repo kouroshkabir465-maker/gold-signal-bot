@@ -635,8 +635,28 @@
   "box_bot": 3656.44,
   "box_size": 30.87,
   "quality": "بالا",
-  "status": "open",
+  "status": "SL",
   "filled_at": "2026-12-17 10:15:00+00:00",
+  "result_at": "2026-12-17 12:45:00+00:00"
+ },
+ {
+  "id": "2026-12-17|brk_up",
+  "day": "2026-12-17",
+  "kind": "brk_up",
+  "dir": "BUY",
+  "bar": "2026-12-17 12:45:00+00:00",
+  "entry": 3687.32,
+  "sl": 3681.14,
+  "tp1": 3693.49,
+  "tp2": 3699.67,
+  "risk": 6.17,
+  "h4": -1,
+  "box_top": 3687.32,
+  "box_bot": 3656.44,
+  "box_size": 30.87,
+  "quality": "پایین",
+  "status": "pending",
+  "filled_at": null,
   "result_at": null
  }
 ]
