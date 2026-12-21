@@ -678,5 +678,25 @@
   "status": "not filled",
   "filled_at": null,
   "result_at": "2026-12-20 23:00:00+00:00"
+ },
+ {
+  "id": "2026-12-21|brk_dn",
+  "day": "2026-12-21",
+  "kind": "brk_dn",
+  "dir": "SELL",
+  "bar": "2026-12-21 08:15:00+00:00",
+  "entry": 3643.7,
+  "sl": 3652.5,
+  "tp1": 3634.89,
+  "tp2": 3626.09,
+  "risk": 8.8,
+  "h4": -1,
+  "box_top": 3687.72,
+  "box_bot": 3643.7,
+  "box_size": 44.02,
+  "quality": "بالا",
+  "status": "pending",
+  "filled_at": null,
+  "result_at": null
  }
 ]
