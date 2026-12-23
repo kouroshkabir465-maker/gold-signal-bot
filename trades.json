@@ -890,7 +890,7 @@
   "src": "XAU/USD · Twelve Data",
   "status": "open",
   "tp1_hit": false,
-  "last_checked": "2026-12-23 07:15:00+00:00"
+  "last_checked": "2026-12-23 07:30:00+00:00"
  },
  {
   "id": 57,
@@ -902,8 +902,10 @@
   "tp1": 3567.6854125681966,
   "tp2": 3548.2748251363937,
   "src": "XAU/USD · Twelve Data",
-  "status": "open",
+  "status": "closed",
   "tp1_hit": false,
-  "last_checked": "2026-12-23 07:15:00+00:00"
+  "last_checked": "2026-12-23 07:30:00+00:00",
+  "closed_at": "2026-12-23 07:45:00+00:00",
+  "R": -1.0
  }
 ]
